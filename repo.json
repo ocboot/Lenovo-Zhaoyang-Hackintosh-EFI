@@ -1,0 +1,78 @@
+{
+  "repo": "Lenovo-Zhaoyang-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Lenovo Zhaoyang",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Zhaoyang (8 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "lenovo",
+    "zhaoyang"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Lenovo/昭阳/E42-80",
+      "slug": "lenovo-e42-80-efi",
+      "title_en": "Lenovo Zhaoyang E42-80",
+      "folder": "Lenovo-Zhaoyang-E42-80",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/昭阳/E49L",
+      "slug": "lenovo-e49l-efi",
+      "title_en": "Lenovo Zhaoyang E49L",
+      "folder": "Lenovo-Zhaoyang-E49L",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/昭阳/E52-80",
+      "slug": "lenovo-e52-80-efi",
+      "title_en": "Lenovo Zhaoyang E52-80",
+      "folder": "Lenovo-Zhaoyang-E52-80",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/昭阳/K2450",
+      "slug": "lenovo-k2450-efi",
+      "title_en": "Lenovo Zhaoyang K2450",
+      "folder": "Lenovo-Zhaoyang-K2450",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/昭阳/K29",
+      "slug": "lenovo-k29-efi",
+      "title_en": "Lenovo Zhaoyang K29",
+      "folder": "Lenovo-Zhaoyang-K29",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/昭阳/K3-IWL",
+      "slug": "lenovo-k3-iwl-efi",
+      "title_en": "Lenovo Zhaoyang K3-IWL",
+      "folder": "Lenovo-Zhaoyang-K3-IWL",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/昭阳/K42-80",
+      "slug": "lenovo-k42-80-efi",
+      "title_en": "Lenovo Zhaoyang K42-80",
+      "folder": "Lenovo-Zhaoyang-K42-80",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/Lenovo/昭阳/K43c-80",
+      "slug": "lenovo-k43c-80-efi",
+      "title_en": "Lenovo Zhaoyang K43c-80",
+      "folder": "Lenovo-Zhaoyang-K43c-80",
+      "version": "1.0.8"
+    }
+  ]
+}
