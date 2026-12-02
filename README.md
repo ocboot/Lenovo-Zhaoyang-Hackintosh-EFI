@@ -17,14 +17,14 @@
 
 ## Supported Models
 
-- **Lenovo Zhaoyang E42-80** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-E42-80-EFI.7z) · [Details](https://ocboot.com/lenovo-e42-80-efi/)
-- **Lenovo Zhaoyang E49L** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-E49L-EFI.7z) · [Details](https://ocboot.com/lenovo-e49l-efi/)
-- **Lenovo Zhaoyang E52-80** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-E52-80-EFI.7z) · [Details](https://ocboot.com/lenovo-e52-80-efi/)
-- **Lenovo Zhaoyang K2450** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K2450-EFI.7z) · [Details](https://ocboot.com/lenovo-k2450-efi/)
-- **Lenovo Zhaoyang K29** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K29-EFI.7z) · [Details](https://ocboot.com/lenovo-k29-efi/)
-- **Lenovo Zhaoyang K3-IWL** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K3-IWL-EFI.7z) · [Details](https://ocboot.com/lenovo-k3-iwl-efi/)
-- **Lenovo Zhaoyang K42-80** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K42-80-EFI.7z) · [Details](https://ocboot.com/lenovo-k42-80-efi/)
-- **Lenovo Zhaoyang K43c-80** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K43c-80-EFI.7z) · [Details](https://ocboot.com/lenovo-k43c-80-efi/)
+- **Lenovo Zhaoyang E42-80** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-E42-80-EFI.7z) · [Details](https://ocboot.com/lenovo-e42-80-hackintosh-efi/)
+- **Lenovo Zhaoyang E49L** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-E49L-EFI.7z) · [Details](https://ocboot.com/lenovo-e49l-hackintosh-efi/)
+- **Lenovo Zhaoyang E52-80** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-E52-80-EFI.7z) · [Details](https://ocboot.com/lenovo-e52-80-hackintosh-efi/)
+- **Lenovo Zhaoyang K2450** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K2450-EFI.7z) · [Details](https://ocboot.com/lenovo-k2450-hackintosh-efi/)
+- **Lenovo Zhaoyang K29** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K29-EFI.7z) · [Details](https://ocboot.com/lenovo-k29-hackintosh-efi/)
+- **Lenovo Zhaoyang K3-IWL** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K3-IWL-EFI.7z) · [Details](https://ocboot.com/lenovo-k3-iwl-hackintosh-efi/)
+- **Lenovo Zhaoyang K42-80** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K42-80-EFI.7z) · [Details](https://ocboot.com/lenovo-k42-80-hackintosh-efi/)
+- **Lenovo Zhaoyang K43c-80** — [EFI Download](https://github.com/ocboot/Lenovo-Zhaoyang-Hackintosh-EFI/releases/download/latest/Lenovo-Zhaoyang-K43c-80-EFI.7z) · [Details](https://ocboot.com/lenovo-k43c-80-hackintosh-efi/)
 
 ## Installation Guide
 
